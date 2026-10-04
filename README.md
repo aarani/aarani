@@ -38,10 +38,6 @@ open source since 2016 — 54 repos and counting
 
 <sub>`Go` · `Firecracker` · `hcsshim` · `gRPC` · `OIDC` · `Helm` — AGPL-3.0, work in progress, not yet audited.</sub>
 
-**[Craftling](https://github.com/GoCraftling/Craftling)** — *run a fleet of Minecraft servers like cloud infrastructure*
-
-On-demand Minecraft hosting on Firecracker with eBPF-based networking. Yes, it's a toy. No, the networking stack is not.
-
 ---
 
 ## 🧰 Things I've built
