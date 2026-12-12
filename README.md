@@ -8,14 +8,14 @@
   <a href="https://www.linkedin.com/in/afshinarani/"><img src="https://img.shields.io/badge/LinkedIn-afshinarani-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:afshin@arani.dev"><img src="https://img.shields.io/badge/Email-afshin%40arani.dev-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://hpcc.dev"><img src="https://img.shields.io/badge/site-hpcc.dev-0e1014?style=flat-square" alt="hpcc.dev"></a>
-  <img src="https://img.shields.io/badge/based%20in-Denmark-C60C30?style=flat-square" alt="Denmark">
+  <img src="https://img.shields.io/badge/based%20in-Lithuania-C60C30?style=flat-square" alt="Lithuania">
 </p>
 
 ---
 
 ```
 $ whoami
-Senior software engineer / solutions architect. Copenhagen.
+Senior software engineer / solutions architect. Vilnius.
 Quant engineering at Danske Bank by day: schedulers, EKS, compilers,
 certificates, and the kind of systems that get audited.
 Protocol implementations in F# and Go by night.
@@ -55,7 +55,7 @@ Also: a **critical severity** vulnerability reported to GitLab via HackerOne. �
 
 ## 🛠️ Day job, abbreviated
 
-Danske Bank, Copenhagen — building for developers and traders inside a heavily regulated environment
+Danske Bank, Vilnius — building for developers and traders inside a heavily regulated environment
 
 ---
 
