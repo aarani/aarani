@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/afshinarani/"><img src="https://img.shields.io/badge/LinkedIn-afshinarani-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:afshin@arani.dev"><img src="https://img.shields.io/badge/Email-afshin%40arani.dev-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://aarani.dev"><img src="https://img.shields.io/badge/site-aarani.dev-0e1014?style=flat-square" alt="aarani.dev"></a>
+  <a href="https://arani.dev"><img src="https://img.shields.io/badge/site-arani.dev-0e1014?style=flat-square" alt="arani.dev"></a>
   <img src="https://img.shields.io/badge/based%20in-Lithuania-C60C30?style=flat-square" alt="Lithuania">
 </p>
 
