@@ -32,11 +32,13 @@ open source since 2016 — 54 repos and counting
 
 ## 🔭 Currently building
 
-**[hpcc](https://github.com/aarani/hpcc)** — *distributed compilation, but it makes sense* · [hpcc.dev](https://hpcc.dev)
+**[nBPF](https://github.com/aarani/nBPF)** — *eBPF for C#, with no libbpf and no native dependencies*
 
-`ccache`, `sccache` and `distcc` all assume the build worker is trusted shared-kernel infrastructure. In a regulated enterprise that assumption ends the conversation. hpcc inverts it: every compile runs inside a per-tenant **Firecracker microVM** (Linux) or **Hyper-V isolated container** (Windows), the worker has no NIC, the container image digest *is* the toolchain identity, and every job lands exactly one audit row.
+A BPF loader written entirely in managed code: it speaks `bpf(2)` directly and parses ELF and BTF itself, much like [`cilium/ebpf`](https://github.com/cilium/ebpf) does for Go. Load a `.bpf.o`, read and write its maps, consume ring buffers, and attach XDP, tc, tracepoint, kprobe, uprobe and fentry/fexit programs, all from C#. The experimental part goes further: write the BPF program itself as a restricted subset of C# and `dotnet build` compiles it to a `.bpf.o` with no clang involved, with the kernel's own structures available as generated, CO-RE-relocated types.
 
-<sub>`Go` · `Firecracker` · `hcsshim` · `gRPC` · `OIDC` · `Helm` — AGPL-3.0, work in progress, not yet audited.</sub>
+<sub>`C#` · `.NET 10` · `eBPF` · `BTF` · `CO-RE` — preview on NuGet, early software, no stable API yet.</sub>
+
+Also in progress: **[hpcc](https://github.com/aarani/hpcc)** — *distributed compilation, but it makes sense* · [hpcc.dev](https://hpcc.dev). Every compile runs inside a per-tenant **Firecracker microVM** (Linux) or **Hyper-V isolated container** (Windows), so the build worker doesn't have to be trusted shared-kernel infrastructure. AGPL-3.0, work in progress, not yet audited.
 
 ---
 
